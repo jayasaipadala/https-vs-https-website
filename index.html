@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Learn HTTP vs HTTPS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>HTTP vs HTTPS: Learn the Difference</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#lessons">Lessons</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home / Intro -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h2>Stay Safe on the Web</h2>
+        <p>
+          This interactive site teaches you the key differences between HTTP and HTTPS,
+          why encryption matters, and how browsers keep your data safer.
+        </p>
+        <button id="start-learning">Start Learning</button>
+      </div>
+    </section>
+
+    <!-- Lessons Overview -->
+    <section id="lessons" class="lessons-section">
+      <h2>10 Short Lessons</h2>
+      <p>Click a lesson to read a quick summary and then take its quiz.</p>
+
+      <div class="lessons-grid">
+        <!-- 10 lesson cards -->
+        <article class="lesson-card" data-lesson="lesson1">
+          <h3>Lesson 1: What Are HTTP and HTTPS?</h3>
+          <p>Basic definitions and what these acronyms stand for.</p>
+          <button class="lesson-btn" data-lesson="lesson1">Open Lesson & Quiz</button>
+        </article>
+
+        <article class="lesson-card" data-lesson="lesson2">
+          <h3>Lesson 2: How HTTP Works</h3>
+          <p>Request/response, ports, and plain-text traffic.</p>
+          <button class="lesson-btn" data-lesson="lesson2">Open Lesson & Quiz</button>
+        </article>
+
+        <article class="lesson-card" data-lesson="lesson3">
+          <h3>Lesson 3: How HTTPS Works</h3>
+          <p>TLS/SSL, secure channels, and handshake basics.</p>
+          <button class="lesson-btn" data-lesson="lesson3">Open Lesson & Quiz</button>
+        </article>
+
+        <article class="lesson-card" data-lesson="lesson4">
+          <h3>Lesson 4: Encryption, Integrity & Authentication</h3>
+          <p>Three security pillars behind HTTPS.</p>
+          <button class="lesson-btn" data-lesson="lesson4">Open Lesson & Quiz</button>
+        </article>
+
+        <article class="lesson-card" data-lesson="lesson5">
+          <h3>Lesson 5: Certificates & CAs</h3>
+          <p>How certificates prove you’re talking to the real site.</p>
+          <button class="lesson-btn" data-lesson="lesson5">Open Lesson & Quiz</button>
+        </article>
+
+        <article class="lesson-card" data-lesson="lesson6">
+          <h3>Lesson 6: Browser Padlock & Mixed Content</h3>
+          <p>What the padlock means and why mixed content is risky.</p>
+          <button class="lesson-btn" data-lesson="lesson6">Open Lesson & Quiz</button>
+        </article>
+
+        <article class="lesson-card" data-lesson="lesson7">
+          <h3>Lesson 7: Attacks on HTTP</h3>
+          <p>Sniffing, man-in-the-middle, and session hijacking.</p>
+          <button class="lesson-btn" data-lesson="lesson7">Open Lesson & Quiz</button>
+        </article>
+
+        <article class="lesson-card" data-lesson="lesson8">
+          <h3>Lesson 8: Limits of HTTPS</h3>
+          <p>What HTTPS does <em>not</em> protect you from.</p>
+          <button class="lesson-btn" data-lesson="lesson8">Open Lesson & Quiz</button>
+        </article>
+
+        <article class="lesson-card" data-lesson="lesson9">
+          <h3>Lesson 9: Moving a Site to HTTPS</h3>
+          <p>High-level steps to upgrade a website securely.</p>
+          <button class="lesson-btn" data-lesson="lesson9">Open Lesson & Quiz</button>
+        </article>
+
+        <article class="lesson-card" data-lesson="lesson10">
+          <h3>Lesson 10: Everyday Best Practices</h3>
+          <p>Practical tips for users when browsing the web.</p>
+          <button class="lesson-btn" data-lesson="lesson10">Open Lesson & Quiz</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Lesson Detail + Quiz -->
+    <section id="quiz" class="quiz-section">
+      <div class="lesson-detail">
+        <h2 id="lesson-title">Select a lesson to begin</h2>
+        <p id="lesson-text">
+          Click any lesson card above to see a short explanation and take its quiz.
+        </p>
+      </div>
+
+      <div class="quiz-container">
+        <h3 id="quiz-title"></h3>
+        <form id="quiz-form">
+          <!-- Questions will be injected here by JavaScript -->
+        </form>
+        <div id="quiz-result"></div>
+        <div class="quiz-actions">
+          <button id="submit-quiz" disabled>Submit Quiz</button>
+          <button id="retry-quiz" disabled>Retry Quiz</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <h2>About This Project</h2>
+      <p>
+        This educational website was created as a class project to explain the
+        differences between HTTP and HTTPS using short lessons and interactive quizzes.
+      </p>
+      <p>
+        It is meant for beginners who want to understand why browser padlocks, HTTPS,
+        and encryption matter for their privacy and security online.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 HTTP vs HTTPS Learning Site</p>
+  </footer>
+
+  <!-- IMPORTANT: script at the end -->
+  <script src="script.js"></script>
+</body>
+</html>
